@@ -1,0 +1,8 @@
+# Course brief (instructor material, not redistributed)
+Feature Engineering - Assignment.docx
+
+# Notebook and OS artefacts
+.ipynb_checkpoints/
+__pycache__/
+Thumbs.db
+desktop.ini
